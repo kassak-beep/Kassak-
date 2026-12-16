@@ -1,0 +1,7 @@
+# This is a plain static site: one self-contained HTML page (Tailwind and fonts
+# load from CDNs), with no framework, package manager or dependencies.
+# The page source lives in README.md, so the build copies it to index.html in
+# the publish folder to serve it at the site root.
+[build]
+  command = "mkdir -p dist && cp README.md dist/index.html"
+  publish = "dist"
